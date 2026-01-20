@@ -1,0 +1,57 @@
+.productList {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+
+.wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 16px;
+    text-align: center;
+}
+
+.search {
+    margin-bottom: 25px;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+}
+
+.search input {
+    padding: 5px;
+    margin-right: 5px;
+    border: solid 1px rgb(208, 208, 208);
+    border-radius: 5px;
+}
+
+.search button {
+    background-color: #2563EB;
+    color: white;
+    padding: 5px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.productCard {
+    display: flex;
+    flex-direction: column;
+    border: solid 1px rgb(208, 208, 208);
+    padding: 20px;
+}
+
+.productCard-btn {
+    background-color: #2563EB;
+    color: white;
+    padding: 5px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.productImage {
+    height: 150px;
+    object-fit: contain;
+    border-radius: 8px;
+}
